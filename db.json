@@ -1,0 +1,16 @@
+{
+  "users": [
+    { "id": "1", "nome": "Joao", "sobrenome": "Silva", "idade": "36", 
+    "cidade": "São Paulo", "estado": "SP", "cep": "01199-270", "profissao": "Oftalmologista" }, 
+     { "id": "2", "nome": "Maria", "sobrenome": "Souza", "idade": "46", 
+    "cidade": "São Paulo", "estado": "SP", "cep": "01499-210", "profissao": "Nutricionista" },
+     { "id": "3", "nome": "Carolina", "sobrenome": "Marquez", "idade": "31", 
+    "cidade": "São Paulo", "estado": "SP", "cep": "01297-230", "profissao": "Nutricionista" },
+     { "id": "4", "nome": "Rafael", "sobrenome": "Albuquerque", "idade": "33", 
+    "cidade": "Ribeirão Preto", "estado": "SP", "cep": "01789-270", "profissao": "Cardiologista" },
+     { "id": "5", "nome": "Gabriel", "sobrenome": "Schueler", "idade": "31", 
+    "cidade": "Belo Horizonte", "estado": "MG", "cep": "03169-280", "profissao": "Endocrinologista" },
+     { "id": "6", "nome": "Marcela", "sobrenome": "Mariana", "idade": "46", 
+    "cidade": "São Paulo", "estado": "SP", "cep": "02112-270", "profissao": "Ginecologista" }
+  ]
+}
